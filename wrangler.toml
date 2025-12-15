@@ -1,5 +1,5 @@
 
-name = "cashfree-backend"
+name = "daamieventsitebackendpayment"
 main = "src/index.js"
 compatibility_date = "2023-10-02"
 
