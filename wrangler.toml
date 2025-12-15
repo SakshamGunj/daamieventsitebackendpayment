@@ -1,0 +1,9 @@
+
+name = "cashfree-backend"
+main = "src/index.js"
+compatibility_date = "2023-10-02"
+
+# Production Variables (Secrets should be added via 'npx wrangler secret put' or the Cloudflare Dashboard)
+[vars]
+CASHFREE_APP_ID = "YOUR_APP_ID"
+CASHFREE_SECRET_KEY = "YOUR_SECRET_KEY"
